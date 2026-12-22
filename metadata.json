@@ -1,0 +1,6 @@
+{
+  "name": "JobPilot AI",
+  "description": "Universal job search and application assistance platform powered by PostgreSQL, Google sign-in, and Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
